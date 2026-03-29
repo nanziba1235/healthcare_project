@@ -1,0 +1,18 @@
+# Backend / Django
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/*.sqlite3
+backend/*.log
+backend/*.pyc
+
+# Frontend / Node
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
